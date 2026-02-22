@@ -1,0 +1,4 @@
+22-02-2026 18:27:51 - Wygenerowano raport
+22-02-2026 18:27:54 - Sprawdzono procesor
+22-02-2026 18:27:56 - Sprawdzono datę i czas
+22-02-2026 18:27:59 - Zamknięto program
